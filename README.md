@@ -20,7 +20,6 @@ Built at **Hochschule Darmstadt** (B.A. Augmented and Virtual Reality Design, 4t
 | **Content** | Data-driven artifacts / diary / locations via JSON schema (`shared/`) |
 | **AI pipeline** | 3D assets generated and integrated via a Claude Code + local-model workflow (assets excluded here) |
 
-~11,100 lines of Swift across 77 files.
 
 ## Tech
 
