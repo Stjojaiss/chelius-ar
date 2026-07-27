@@ -1,0 +1,37 @@
+[
+  {
+    "id": "card-prized-stone",
+    "belongingID": "prized-stone",
+    "dateLine": "Felsenmeer · 25 July 1888",
+    "bodyText": "Found at the eastern edge of the great boulder field. The specimen is unusually regular in form — a near-perfect sphere of weathered granite, some 8 cm in diameter. The surface bears the characteristic pitting of millennia of freeze-thaw action. I have wrapped it in oilcloth for transport.",
+    "isStandIn": true
+  },
+  {
+    "id": "card-buntsandstein",
+    "belongingID": "buntsandstein",
+    "dateLine": "Steinbruch · 22 July 1888",
+    "bodyText": "The quarry face reveals a clean cross-section of the Buntsandstein formation. The stratification is remarkably regular — horizontal beds of reddish sandstone, each 15–30 cm thick, separated by thin clay partings. The iron content is immediately apparent from the colour.",
+    "isStandIn": true
+  },
+  {
+    "id": "card-granite-quartz",
+    "belongingID": "granite-quartz",
+    "dateLine": "Felswand · 24 July 1888",
+    "bodyText": "A fine quartz vein cuts through the host granite at an angle of approximately 30°. The vein is 4 cm wide and shows typical milky-white colouration. Some sections are translucent, suggesting high purity. The country rock granite is coarse-grained, K-feldspar dominant.",
+    "isStandIn": true
+  },
+  {
+    "id": "card-fern-fossil",
+    "belongingID": "fern-fossil",
+    "dateLine": "Waldweg · 21 July 1888",
+    "bodyText": "Embedded in the dark shale: a leaf impression of Pecopteris, a tree-fern that flourished in the Carboniferous coal forests. The frond is almost 12 cm long, the leaflets clearly imprinted. A beautiful specimen of Odenwald's deep geological past.",
+    "isStandIn": true
+  },
+  {
+    "id": "card-ink-bottle",
+    "belongingID": "ink-bottle",
+    "dateLine": "Camp near Hütte · 20 July 1888",
+    "bodyText": "My ink bottle — the small one with the blue stopper — has gone missing from the camp. I suspect it rolled under the provision crate. I shall use the spare. Tomorrow we move to the Felsenmeer. Fine weather expected.",
+    "isStandIn": true
+  }
+]

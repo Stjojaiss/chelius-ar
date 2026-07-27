@@ -1,0 +1,26 @@
+[
+  {
+    "id": "notizbuch",
+    "kind": "notizbuch",
+    "name": "Notizbuch",
+    "shortDescription": "Feldbuch von Karl Chelius, 1888.",
+    "markerID": null,
+    "isCollected": false
+  },
+  {
+    "id": "hammer",
+    "kind": "hammer",
+    "name": "Hammer",
+    "shortDescription": "Geologenhammer zum Aufbrechen von Gestein.",
+    "markerID": "waypoint-hammer",
+    "isCollected": false
+  },
+  {
+    "id": "lupe",
+    "kind": "lupe",
+    "name": "Lupe",
+    "shortDescription": "Handlupe zum Untersuchen von Mineralien.",
+    "markerID": "waypoint-lupe",
+    "isCollected": false
+  }
+]

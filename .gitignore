@@ -1,0 +1,11 @@
+.DS_Store
+# Xcode / build
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+# Large 3D assets (not distributed)
+*.usdz
+*.usdc
+*.fbx
+*.reality

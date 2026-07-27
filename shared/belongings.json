@@ -1,0 +1,42 @@
+[
+  {
+    "id": "prized-stone",
+    "name": "Melaquartz Diorite",
+    "kind": "prized-stone",
+    "shortDescription": "A special piece from the Felsenmeer — dark quartz diorite with visible crystals.",
+    "geologicalContext": "The Felsenmeer near Lautertal is one of the most impressive geotopes in the Odenwald. The dark melaquartz diorite formed around 340 million years ago, when magma slowly solidified deep within the Earth's crust. Woolsack weathering rounded the blocks, and during the last ice age they slid down the slope of the Felsberg as a massive block field. Karl Chelius mapped the Odenwald from 1888 for the Grand Ducal Geological Survey in Darmstadt.",
+    "isCollected": false
+  },
+  {
+    "id": "buntsandstein",
+    "name": "Bunter Sandstone",
+    "kind": "buntsandstein",
+    "shortDescription": "Red sandstone from the Triassic — the defining rock of the southern Odenwald.",
+    "geologicalContext": "The Bunter Sandstone (Triassic, around 250 million years ago) shapes the geology of the southern Odenwald. Its characteristic reddish-brown colour comes from iron oxide deposited in a desert landscape. Chelius described extensive outcrops along the old quarry paths.",
+    "isCollected": false
+  },
+  {
+    "id": "granite-quartz",
+    "name": "Granite Quartz",
+    "kind": "granite-quartz",
+    "shortDescription": "A quartz crystal within Variscan granite, typical of the northern Odenwald.",
+    "geologicalContext": "The northern Odenwald is composed of Variscan granites (around 320 million years old), which rose during the late Carboniferous mountain-building period. Quartz veins run through the granite — Chelius documented them as evidence of hot solutions that once circulated through the rock.",
+    "isCollected": false
+  },
+  {
+    "id": "fern-fossil",
+    "name": "Fern Fossil",
+    "kind": "fern-fossil",
+    "shortDescription": "The imprint of a fern frond in clay shale — a remnant of the Carboniferous forests.",
+    "geologicalContext": "Clay shale from the Carboniferous (around 300 million years ago) occasionally preserves the fronds of ferns and tree ferns that once formed the vast coal forests of Central Europe. Chelius collected several such pieces during his fieldwork.",
+    "isCollected": false
+  },
+  {
+    "id": "ink-bottle",
+    "name": "Ink Bottle",
+    "kind": "ink-bottle",
+    "shortDescription": "A small field ink bottle — perhaps left behind by Chelius during his fieldwork in 1888.",
+    "geologicalContext": "This small glass bottle — typical field equipment of the late 19th century — was found near a campsite used by Chelius and his survey party in the summer of 1888. He may have used it to fill his mapping pen.",
+    "isCollected": false
+  }
+]

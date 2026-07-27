@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dl-chelius-01",
+    "phase": "cheliusMeeting",
+    "text": "Ah, ein neuer Begleiter! Ich bin Karl Chelius — Geologe, Kartograph und Entdecker des Odenwalds.",
+    "durationHint": 5.5
+  },
+  {
+    "id": "dl-chelius-02",
+    "phase": "cheliusMeeting",
+    "text": "Dieser Geopark birgt Geheimnisse von 300 Millionen Jahren. Ich zeige Ihnen den Weg.",
+    "durationHint": 5.0
+  },
+  {
+    "id": "dl-chelius-03",
+    "phase": "notebookGift",
+    "text": "Nehmen Sie dieses Notizbuch — tragen Sie ein, was Sie entdecken. Ein Geologe ohne Aufzeichnungen ist wie ein Kompass ohne Nadel.",
+    "durationHint": 6.0
+  },
+  {
+    "id": "dl-hammer-01",
+    "phase": "walkingToHammer",
+    "text": "Etwas weiter im Gelände liegt ein Hammer, den ich auf meiner letzten Exkursion zurückgelassen habe. Finden Sie ihn!",
+    "durationHint": 5.5
+  },
+  {
+    "id": "dl-hammer-02",
+    "phase": "hammerFound",
+    "text": "Ausgezeichnet! Mit diesem Hammer lässt sich Gestein aufbrechen. Er hat mir 1888 gute Dienste geleistet.",
+    "durationHint": 4.5
+  },
+  {
+    "id": "dl-lupe-01",
+    "phase": "walkingToLupe",
+    "text": "Nun zur Lupe. Ohne sie sieht man Quarz von Feldspat nicht unterscheiden. Sie liegt irgendwo in der Nähe.",
+    "durationHint": 5.5
+  },
+  {
+    "id": "dl-lupe-02",
+    "phase": "lupeFound",
+    "text": "Vortrefflich. Halten Sie die Lupe nah an das Gestein — Sie werden staunen, was sich darin verbirgt.",
+    "durationHint": 4.5
+  },
+  {
+    "id": "dl-stone-01",
+    "phase": "walkingToStone",
+    "text": "Jetzt zum eigentlichen Ziel: ein Melaquarzdiorit. Eines der seltsamsten Gesteine des nördlichen Odenwalds.",
+    "durationHint": 5.5
+  },
+  {
+    "id": "dl-stone-02",
+    "phase": "stoneRevealed",
+    "text": "Da ist er! Dunkel, dicht, mit hellen Einschlüssen. Schlagen Sie ihn auf — dann erst zeigt er sein wahres Gesicht.",
+    "durationHint": 5.0
+  },
+  {
+    "id": "dl-hammer-game-01",
+    "phase": "hammerMinigame",
+    "text": "Fünf kräftige Schläge. Nicht zögerlich — der Stein gibt nach, wenn man es ernst meint.",
+    "durationHint": 4.5
+  },
+  {
+    "id": "dl-lupe-game-01",
+    "phase": "lupeMinigame",
+    "text": "Halten Sie den Daumen fest und nähern Sie sich dem Stein. Die Kristalle — sehen Sie, wie sie aufleuchten?",
+    "durationHint": 5.5
+  },
+  {
+    "id": "dl-outro-01",
+    "phase": "outro",
+    "text": "Was für ein Fund. Dieser Melaquarzdiorit wird in meinem Bericht von 1889 seinen Platz haben. Ich danke Ihnen, mein Freund.",
+    "durationHint": 6.0
+  }
+]

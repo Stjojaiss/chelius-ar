@@ -1,0 +1,83 @@
+[
+  {
+    "id": "chelius-start",
+    "name": "Karl Chelius · Treffpunkt",
+    "artifactID": null,
+    "toolID": null,
+    "latitude": 49.6245,
+    "longitude": 8.8125,
+    "isVisited": false
+  },
+  {
+    "id": "waypoint-hammer",
+    "name": "Hammerfundstelle",
+    "artifactID": null,
+    "toolID": "hammer",
+    "latitude": 49.625,
+    "longitude": 8.813,
+    "isVisited": false
+  },
+  {
+    "id": "waypoint-lupe",
+    "name": "Lupenfundstelle",
+    "artifactID": null,
+    "toolID": "lupe",
+    "latitude": 49.6238,
+    "longitude": 8.8118,
+    "isVisited": false
+  },
+  {
+    "id": "stone-melaquarzdiorit",
+    "name": "Melaquarzdiorit · Fundstelle",
+    "artifactID": null,
+    "toolID": null,
+    "latitude": 49.6242,
+    "longitude": 8.8112,
+    "isVisited": false
+  },
+  {
+    "id": "marker-felsenmeer-01",
+    "name": "Melaquartz Diorite",
+    "artifactID": "prized-stone",
+    "toolID": null,
+    "latitude": 49.624,
+    "longitude": 8.8117,
+    "isVisited": false
+  },
+  {
+    "id": "marker-steinbruch-01",
+    "name": "Steinbruch · Buntsandstein",
+    "artifactID": "buntsandstein",
+    "toolID": null,
+    "latitude": 49.6252,
+    "longitude": 8.8133,
+    "isVisited": false
+  },
+  {
+    "id": "marker-fels-02",
+    "name": "Felswand · Granite Quartz",
+    "artifactID": "granite-quartz",
+    "toolID": null,
+    "latitude": 49.6235,
+    "longitude": 8.8122,
+    "isVisited": false
+  },
+  {
+    "id": "marker-waldweg-01",
+    "name": "Waldweg · Fern Fossil",
+    "artifactID": "fern-fossil",
+    "toolID": null,
+    "latitude": 49.6248,
+    "longitude": 8.8109,
+    "isVisited": false
+  },
+  {
+    "id": "marker-huette-01",
+    "name": "Hütte · Ink Bottle",
+    "artifactID": "ink-bottle",
+    "toolID": null,
+    "latitude": 49.6228,
+    "longitude": 8.8141,
+    "isVisited": false
+  }
+]
